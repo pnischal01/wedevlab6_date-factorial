@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<head>
+    <title>web dev6</title>
+    <style>
+        *{
+            text-align: center;
+            background-color: rgb(25, 3, 54);
+            color: white;
+        }
+        h1{
+            color: antiquewhite;
+        }
+        button{
+            background-color: beige;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Factorial & Display Date</h1>
+
+    <p>
+        <button onclick="showdate()">Display Date</button>
+        <input type="text" id="a">
+        <button onclick="fact()">Calculate Factorial</button>
+    </p>
+
+
+
+
+    <script>
+        function showdate() {
+            document.getElementById("a").value = new Date().toLocaleDateString();
+        }
+
+        function fact() {
+            let num = prompt("Enter a number to calculate its factorial:");
+            num = parseInt(num);
+            let fact = 1;
+            for (let i = 1; i <= num; i++) {
+                fact *= i;
+            }
+            alert("The factorial of " + num + " is " + fact);
+        }
+
+        
+    </script>
+
+</body>
+</html>
